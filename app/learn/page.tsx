@@ -167,14 +167,13 @@ export default function LearnPage() {
           <h1>Clear answers about acupuncture and your care.</h1>
           <p className={styles.heroIntro}>Explore practical guidance on fertility and IVF, women’s health, pain, stress, sleep, and digestion—written to help you understand what acupuncture can do and what a personalized treatment plan may look like.</p>
           <nav className={styles.jumpNav} aria-label="Blog sections">
-            <a href="#springwell-view">SpringWell View</a>
             <a href="#start-here">Start here</a>
             <a href="#research">Research &amp; evidence</a>
+            <a href="#springwell-view">SpringWell View</a>
           </nav>
         </div>
       </header>
 
-      <main className={styles.pageSections}>
       <section className={styles.answersSection} id="start-here" aria-labelledby="start-here-title">
         <div className="container">
           <div className={styles.sectionHeading}><p className="eyebrow">Start here</p><h2 id="start-here-title">Common questions, direct answers.</h2></div>
@@ -197,6 +196,11 @@ export default function LearnPage() {
         <div className="container">
           <div className={styles.sectionHeading}><p className="eyebrow" id="springwell-view-title">SpringWell View</p></div>
           <div className={styles.viewList}>
+            <div className={styles.viewFeature}>
+              <div className={styles.viewMeta}><span>Pain &amp; chronic pain and mobility</span><time dateTime="2026-12-01">December 1, 2026</time></div>
+              <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-chronic-pain-herndon-va">Acupuncture for Chronic Pain in Herndon, VA: Relief That Helps You Move Freely Again</Link></h3><p>How acupuncture eases pain that lingers, calms overactive pain signaling, and restores freer, easier movement.</p></div>
+              <Link className={styles.arrowLink} href="/blog/acupuncture-for-chronic-pain-herndon-va" aria-label="Read about acupuncture for chronic pain in Herndon"><ArrowIcon /></Link>
+            </div>
             <div className={styles.viewFeature}>
               <div className={styles.viewMeta}><span>Pain &amp; TMJ and jaw pain</span><time dateTime="2026-11-24">November 24, 2026</time></div>
               <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-tmj-jaw-pain-herndon-va">Acupuncture for TMJ and Jaw Pain in Herndon, VA: Relief for Clenching, Clicking, and Tension</Link></h3><p>How acupuncture releases tight jaw muscles, calms the clenching pattern, and helps your jaw, neck, and head feel easy again.</p></div>
@@ -257,7 +261,6 @@ export default function LearnPage() {
           <div><p>SpringWell provides individualized acupuncture care for patients in Herndon, Reston, Sterling, Tysons, and across Northern Virginia.</p><div className={styles.localActions}><Link className="button button-primary" href="/book">Book an appointment <ArrowIcon /></Link><Link className="text-link" href="/contact">Ask a question <ArrowIcon /></Link></div></div>
         </div>
       </section>
-      </main>
       <BottomCTA />
     </PageShell>
   );
