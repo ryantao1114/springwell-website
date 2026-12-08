@@ -197,6 +197,11 @@ export default function LearnPage() {
           <div className={styles.sectionHeading}><p className="eyebrow" id="springwell-view-title">SpringWell View</p></div>
           <div className={styles.viewList}>
             <div className={styles.viewFeature}>
+              <div className={styles.viewMeta}><span>Pain &amp; myofascial pain and muscle tension</span><time dateTime="2026-12-08">December 8, 2026</time></div>
+              <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-myofascial-pain-herndon-va">Acupuncture for Myofascial Pain in Herndon, VA: Relief for Muscle Tension and Trigger Points</Link></h3><p>How acupuncture releases trigger points and taut muscle bands, eases referred pain, and restores freer movement.</p></div>
+              <Link className={styles.arrowLink} href="/blog/acupuncture-for-myofascial-pain-herndon-va" aria-label="Read about acupuncture for myofascial pain in Herndon"><ArrowIcon /></Link>
+            </div>
+            <div className={styles.viewFeature}>
               <div className={styles.viewMeta}><span>Pain &amp; chronic pain and mobility</span><time dateTime="2026-12-01">December 1, 2026</time></div>
               <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-chronic-pain-herndon-va">Acupuncture for Chronic Pain in Herndon, VA: Relief That Helps You Move Freely Again</Link></h3><p>How acupuncture eases pain that lingers, calms overactive pain signaling, and restores freer, easier movement.</p></div>
               <Link className={styles.arrowLink} href="/blog/acupuncture-for-chronic-pain-herndon-va" aria-label="Read about acupuncture for chronic pain in Herndon"><ArrowIcon /></Link>
