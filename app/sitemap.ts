@@ -33,6 +33,7 @@ const routes = [
   { path: "/blog/acupuncture-for-tmj-jaw-pain-herndon-va", priority: 0.8 },
   { path: "/blog/acupuncture-for-chronic-pain-herndon-va", priority: 0.8 },
   { path: "/blog/acupuncture-for-myofascial-pain-herndon-va", priority: 0.8 },
+  { path: "/blog/acupuncture-for-ibs-herndon-va", priority: 0.8 },
   { path: "/blog/anthem-in-network-herndon-va", priority: 0.8 },
   { path: "/faq", priority: 0.7 },
   { path: "/contact", priority: 0.8 },

@@ -197,6 +197,11 @@ export default function LearnPage() {
           <div className={styles.sectionHeading}><p className="eyebrow" id="springwell-view-title">SpringWell View</p></div>
           <div className={styles.viewList}>
             <div className={styles.viewFeature}>
+              <div className={styles.viewMeta}><span>Digestion &amp; IBS and bloating</span><time dateTime="2026-12-15">December 15, 2026</time></div>
+              <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-ibs-herndon-va">Acupuncture for IBS in Herndon, VA: Relief for Bloating and Irregular Digestion</Link></h3><p>How acupuncture calms the stress–gut response, eases bloating, and helps digestion settle into a steadier rhythm.</p></div>
+              <Link className={styles.arrowLink} href="/blog/acupuncture-for-ibs-herndon-va" aria-label="Read about acupuncture for IBS in Herndon"><ArrowIcon /></Link>
+            </div>
+            <div className={styles.viewFeature}>
               <div className={styles.viewMeta}><span>Pain &amp; myofascial pain and muscle tension</span><time dateTime="2026-12-08">December 8, 2026</time></div>
               <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-myofascial-pain-herndon-va">Acupuncture for Myofascial Pain in Herndon, VA: Relief for Muscle Tension and Trigger Points</Link></h3><p>How acupuncture releases trigger points and taut muscle bands, eases referred pain, and restores freer movement.</p></div>
               <Link className={styles.arrowLink} href="/blog/acupuncture-for-myofascial-pain-herndon-va" aria-label="Read about acupuncture for myofascial pain in Herndon"><ArrowIcon /></Link>
