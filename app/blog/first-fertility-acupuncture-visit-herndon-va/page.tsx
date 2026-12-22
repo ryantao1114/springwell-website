@@ -155,7 +155,7 @@ export default function FirstFertilityAcupunctureVisitArticle() {
 
           <div className={styles.articleBody}>
             <p className={styles.lead}>At your first fertility acupuncture visit at SpringWell Acupuncture in Herndon, VA, you can expect a detailed consultation, an individualized traditional Chinese medicine assessment, acupuncture treatment when appropriate, and a care plan aligned with your fertility timeline.</p>
-            <p>Whether you are trying to conceive naturally, preparing for IUI or IVF, in an active treatment cycle, or looking for support after a previous cycle, the first visit is used to understand your history and build an individualized plan. SpringWell serves patients from Herndon, Reston, Sterling, Fairfax, Tysons, and communities throughout Northern Virginia.</p>
+            <p>Whether you are trying to conceive naturally, preparing for IUI or IVF, in an active treatment cycle, or looking for support after a previous cycle, the first visit is used to understand your history and build an individualized plan. SpringWell serves patients from Herndon, Reston, Sterling, Ashburn, Fairfax, Tysons, and communities throughout Northern Virginia.</p>
 
             <section id="before">
               <h2>How to Prepare for Your First Fertility Acupuncture Visit</h2>

@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: "Where can I find acupuncture for TMJ near Herndon and Reston, Virginia?",
-    answer: `SpringWell Acupuncture is located at ${site.address} and is open Tuesday, Thursday, Friday, and Sunday from 9:00 AM to 6:30 PM. The clinic serves patients from Herndon, Reston, Sterling, Vienna, Tysons, Fairfax, and nearby Northern Virginia communities.`,
+    answer: `SpringWell Acupuncture is located at ${site.address} and is open Tuesday, Thursday, Friday, and Sunday from 9:00 AM to 6:30 PM. The clinic serves patients from Herndon, Reston, Sterling, Ashburn, Vienna, Tysons, Fairfax, and nearby Northern Virginia communities.`,
   },
 ] as const;
 
@@ -190,7 +190,7 @@ export default function AcupunctureForTmjJawPainArticle() {
             <section id="questions">
               <h2>Common Questions About Acupuncture for TMJ and Jaw Pain</h2>
               {faqs.map((item) => <div key={item.question}><h3>{item.question}</h3><p>{item.answer}</p></div>)}
-              <p>SpringWell Acupuncture welcomes patients from Herndon, Reston, Sterling, Vienna, Tysons, Fairfax, and the broader Northern Virginia and DC metro area. The clinic is located at <a href={site.directionsUrl} target="_blank" rel="noreferrer">{site.address}</a>.</p>
+              <p>SpringWell Acupuncture welcomes patients from Herndon, Reston, Sterling, Ashburn, Vienna, Tysons, Fairfax, and the broader Northern Virginia and DC metro area. The clinic is located at <a href={site.directionsUrl} target="_blank" rel="noreferrer">{site.address}</a>.</p>
               <div className={styles.articleCta}>
                 <div><p className="eyebrow">TMJ and jaw pain care in Herndon</p><h2>Start loosening the jaw that never rests.</h2><p>Schedule an initial consultation to talk through your jaw pattern, your clenching, and what care may look like for you.</p></div>
                 <a className="button button-primary" href={site.bookingUrl} target="_blank" rel="noreferrer">Book an initial appointment <ArrowIcon /></a>

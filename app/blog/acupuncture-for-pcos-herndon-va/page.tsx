@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: "Where can I find acupuncture for PCOS near Herndon and Reston, Virginia?",
-    answer: `SpringWell Acupuncture is located at ${site.address} and is open Tuesday, Thursday, Friday, and Sunday from 9:00 AM to 6:30 PM. The clinic serves patients from Herndon, Reston, Sterling, Vienna, Tysons, Fairfax, and nearby Northern Virginia communities.`,
+    answer: `SpringWell Acupuncture is located at ${site.address} and is open Tuesday, Thursday, Friday, and Sunday from 9:00 AM to 6:30 PM. The clinic serves patients from Herndon, Reston, Sterling, Ashburn, Vienna, Tysons, Fairfax, and nearby Northern Virginia communities.`,
   },
 ] as const;
 
@@ -190,7 +190,7 @@ export default function AcupunctureForPcosArticle() {
             <section id="questions">
               <h2>Common Questions About Acupuncture for PCOS</h2>
               {faqs.map((item) => <div key={item.question}><h3>{item.question}</h3><p>{item.answer}</p></div>)}
-              <p>SpringWell Acupuncture welcomes patients from Herndon, Reston, Sterling, Vienna, Tysons, Fairfax, and the broader Northern Virginia and DC metro area. The clinic is located at <a href={site.directionsUrl} target="_blank" rel="noreferrer">{site.address}</a>. Call {site.phone} to ask about care for PCOS and irregular cycles.</p>
+              <p>SpringWell Acupuncture welcomes patients from Herndon, Reston, Sterling, Ashburn, Vienna, Tysons, Fairfax, and the broader Northern Virginia and DC metro area. The clinic is located at <a href={site.directionsUrl} target="_blank" rel="noreferrer">{site.address}</a>. Call {site.phone} to ask about care for PCOS and irregular cycles.</p>
               <div className={styles.articleCta}>
                 <div><p className="eyebrow">PCOS and women&apos;s health care in Herndon</p><h2>Let your cycle settle into a steadier rhythm.</h2><p>Schedule an initial consultation to talk through your cycle pattern and what care may look like for you.</p></div>
                 <a className="button button-primary" href={site.bookingUrl} target="_blank" rel="noreferrer">Book an initial appointment <ArrowIcon /></a>

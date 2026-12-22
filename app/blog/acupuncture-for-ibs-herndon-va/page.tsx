@@ -29,7 +29,7 @@ const faqs = [
   },
   {
     question: "Where can I find acupuncture for IBS near Herndon and Reston, Virginia?",
-    answer: `SpringWell Acupuncture is located at ${site.address} and is open Tuesday, Thursday, Friday, and Sunday from 9:00 AM to 6:30 PM. The clinic serves patients from Herndon, Reston, Sterling, Vienna, Tysons, Fairfax, and nearby Northern Virginia communities.`,
+    answer: `SpringWell Acupuncture is located at ${site.address} and is open Tuesday, Thursday, Friday, and Sunday from 9:00 AM to 6:30 PM. The clinic serves patients from Herndon, Reston, Sterling, Ashburn, Vienna, Tysons, Fairfax, and nearby Northern Virginia communities.`,
   },
 ] as const;
 
@@ -190,7 +190,7 @@ export default function AcupunctureForIbsArticle() {
             <section id="questions">
               <h2>Common Questions About Acupuncture for IBS</h2>
               {faqs.map((item) => <div key={item.question}><h3>{item.question}</h3><p>{item.answer}</p></div>)}
-              <p>SpringWell Acupuncture welcomes patients from Herndon, Reston, Sterling, Vienna, Tysons, Fairfax, and the broader Northern Virginia and DC metro area. The clinic is located at <a href={site.directionsUrl} target="_blank" rel="noreferrer">{site.address}</a>. Call {site.phone} to ask about care for IBS and bloating.</p>
+              <p>SpringWell Acupuncture welcomes patients from Herndon, Reston, Sterling, Ashburn, Vienna, Tysons, Fairfax, and the broader Northern Virginia and DC metro area. The clinic is located at <a href={site.directionsUrl} target="_blank" rel="noreferrer">{site.address}</a>. Call {site.phone} to ask about care for IBS and bloating.</p>
               <div className={styles.articleCta}>
                 <div><p className="eyebrow">IBS and digestive care in Herndon</p><h2>Let your digestion settle into a steadier rhythm.</h2><p>Schedule an initial consultation to talk through your bloating, bowel pattern, and what care may look like for you.</p></div>
                 <a className="button button-primary" href={site.bookingUrl} target="_blank" rel="noreferrer">Book an initial appointment <ArrowIcon /></a>
