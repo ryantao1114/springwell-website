@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound, permanentRedirect } from "next/navigation";
 import { ArrowIcon } from "../../components/icons";
 import { PageShell } from "../../components/site-shell";
+import { FertilityCityLinks } from "../../components/fertility-city-page";
 import { site } from "../../config/site";
 import { careAreas, conditionDetails, getCareArea } from "../care-data";
 import { ConditionFlipCard } from "../condition-flip-card";
@@ -98,6 +99,7 @@ export default async function CareAreaPage({params}:Props){const {slug}=await pa
   <section className="section-pad care-visit-section"><div className="container"><div className="care-section-heading"><p className="eyebrow">Your visit at SpringWell</p>{!isPain&&<><h2>Personalized care, step by step.</h2><p>Every plan is adjusted to your symptoms, health history, comfort, and goals.</p></>}</div><div className="care-visit-grid">{area.visitSteps.map((step,index)=><article key={step.title}><span className="care-visit-number">0{index+1}</span><h3>{step.title}</h3><p>{step.text}</p><small>{step.tools}</small></article>)}</div><div className="care-visit-action"><a className="button button-primary" href={site.bookingUrl} target="_blank" rel="noreferrer">Book Your Visit <ArrowIcon/></a></div></div></section>
   {isWomensHealth && <CareFaq type="womens"/>}
   {isFertility && <CareFaq type="fertility"/>}
+  {isFertility && <FertilityCityLinks/>}
   <AppointmentOptions/>
   <TalkSection/>
   </PageShell>}
