@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowIcon } from "../components/icons";
+import { ClinicMap } from "../components/clinic-map";
 import { FertilityCityPage } from "../components/fertility-city-page";
 import { site } from "../config/site";
 import styles from "../fertility-city.module.css";
@@ -105,6 +106,11 @@ export default function FertilityAcupunctureHerndonPage() {
         rushing from the office, and a calmer start to the week ahead.
       </p>
 
+      <figure className={styles.inlineFigure}>
+        <img src="/images/fertility-journey-support.jpg" alt="Fertility acupuncture in Herndon, VA — support through your fertility journey at SpringWell Acupuncture" loading="lazy" />
+      </figure>
+
+      <ClinicMap city="Herndon" />
       <h2>How We Help Herndon Fertility Patients</h2>
       <p>
         Fertility acupuncture at SpringWell is built around your cycle, not a generic protocol. Whether you are trying naturally, preparing for IUI, or
@@ -138,6 +144,10 @@ export default function FertilityAcupunctureHerndonPage() {
         Your full care plan lives on our main <Link href="/care/fertility-ivf-support">fertility and IVF support page</Link>, which covers how
         acupuncture and herbal medicine work together across a cycle.
       </p>
+
+      <figure className={styles.inlineFigure}>
+        <img src="/images/chinese-medicine-consultation.jpg" alt="Fertility acupuncture in Herndon, VA — a fertility consultation in Herndon at SpringWell Acupuncture" loading="lazy" />
+      </figure>
 
       <h2>How Fertility Care Works Here</h2>
       <p>

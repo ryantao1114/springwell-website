@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowIcon } from "../components/icons";
+import { ClinicMap } from "../components/clinic-map";
 import { FertilityCityPage } from "../components/fertility-city-page";
 import { site } from "../config/site";
 import styles from "../fertility-city.module.css";
@@ -103,6 +104,11 @@ export default function FertilityAcupunctureSterlingPage() {
         partner can come in while the other stays home with the kids, or you can both come together without arranging weekday childcare and time off.
       </p>
 
+      <figure className={styles.inlineFigure}>
+        <img src="/images/home-fertility-family.jpg" alt="Fertility acupuncture near Sterling, VA — growing your family with acupuncture support at SpringWell Acupuncture" loading="lazy" />
+      </figure>
+
+      <ClinicMap city="Sterling" />
       <h2>How We Help Sterling Fertility Patients</h2>
       <p>
         A large share of our Sterling patients come to us before — or instead of — jumping straight to medicated cycles. Chinese medicine has a long,
@@ -136,6 +142,10 @@ export default function FertilityAcupunctureSterlingPage() {
         The full picture of how acupuncture and herbs work across a cycle is on our main{" "}
         <Link href="/care/fertility-ivf-support">fertility and IVF support page</Link>.
       </p>
+
+      <figure className={styles.inlineFigure}>
+        <img src="/images/bringing-balance-back.webp" alt="Fertility acupuncture near Sterling, VA — restoring cycle balance at SpringWell Acupuncture" loading="lazy" />
+      </figure>
 
       <h2>How Fertility Care Works Here</h2>
       <p>

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowIcon } from "../components/icons";
+import { ClinicMap } from "../components/clinic-map";
 import { FertilityCityPage } from "../components/fertility-city-page";
 import { site } from "../config/site";
 import styles from "../fertility-city.module.css";
@@ -99,6 +100,11 @@ export default function FertilityAcupunctureAshburnPage() {
         weekend drive instead of squeezing a weekday trip between work in the Dulles corridor and an early monitoring appointment.
       </p>
 
+      <figure className={styles.inlineFigure}>
+        <img src="/images/fertility-journey-support.jpg" alt="Fertility acupuncture near Ashburn, VA — support through IVF and IUI cycles at SpringWell Acupuncture" loading="lazy" />
+      </figure>
+
+      <ClinicMap city="Ashburn" />
       <h2>How We Help Ashburn Fertility Patients</h2>
       <p>
         Fertility care here is cycle-adapted, which means your treatment is rebuilt around where you are — in your natural cycle, in a stimulation
@@ -130,6 +136,10 @@ export default function FertilityAcupunctureAshburnPage() {
         The complete approach — acupuncture, herbs, and how they fit each cycle phase — is detailed on our main{" "}
         <Link href="/care/fertility-ivf-support">fertility and IVF support page</Link>.
       </p>
+
+      <figure className={styles.inlineFigure}>
+        <img src="/images/fertility-support.webp" alt="Fertility acupuncture near Ashburn, VA — fertility-focused acupuncture care at SpringWell Acupuncture" loading="lazy" />
+      </figure>
 
       <h2>How Fertility Care Works Here</h2>
       <p>

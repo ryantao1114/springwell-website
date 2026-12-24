@@ -1,16 +1,12 @@
 import Link from "next/link";
 import { BottomCTA, InteriorHero, PageShell } from "./site-shell";
 import { site } from "../config/site";
+import { cityPages as allCityPages, relatedCityPages, type CityName } from "./city-pages-data";
 import styles from "../fertility-city.module.css";
 
 export type CityFaq = { question: string; answer: string };
 
-const cityPages = [
-  { city: "Herndon", slug: "/fertility-acupuncture-herndon-va", note: "Right here in Herndon, on Carlisle Drive off Elden Street, with Sunday appointments." },
-  { city: "Reston", slug: "/fertility-acupuncture-reston-va", note: "About 10 minutes from Reston Town Center, with Sunday appointments." },
-  { city: "Sterling", slug: "/fertility-acupuncture-sterling-va", note: "About 12–15 minutes from Cascades, Potomac Falls, and Sterling Park." },
-  { city: "Ashburn", slug: "/fertility-acupuncture-ashburn-va", note: "About 15–20 minutes from Brambleton, Broadlands, and One Loudoun." },
-] as const;
+const cityPages = allCityPages.filter((page) => page.theme === "fertility");
 
 export function FertilityCityPage({
   city,
@@ -76,7 +72,7 @@ export function FertilityCityPage({
     ],
   };
 
-  const nearby = cityPages.filter((page) => page.slug !== slug);
+  const { sameTheme: nearby, sameCity } = relatedCityPages("fertility", city as CityName, slug);
 
   return (
     <PageShell>
@@ -120,12 +116,20 @@ export function FertilityCityPage({
               <ul>
                 {nearby.map((page) => (
                   <li key={page.slug}>
-                    <Link href={page.slug}>Fertility acupuncture near {page.city}, VA</Link>
+                    <Link href={page.slug}>{page.label}</Link>
                   </li>
                 ))}
                 <li>
                   <Link href="/care/fertility-ivf-support">Fertility &amp; IVF acupuncture in Herndon, VA</Link>
                 </li>
+              </ul>
+              <h2>More care for {city} patients</h2>
+              <ul>
+                {sameCity.map((page) => (
+                  <li key={page.slug}>
+                    <Link href={page.slug}>{page.label}</Link>
+                  </li>
+                ))}
               </ul>
             </div>
           </article>
@@ -148,7 +152,7 @@ export function FertilityCityLinks() {
         <div className={styles.cityLinksGrid}>
           {cityPages.map((page) => (
             <Link key={page.slug} href={page.slug}>
-              Fertility acupuncture near {page.city}, VA
+              {page.label}
               <span>{page.note}</span>
             </Link>
           ))}
