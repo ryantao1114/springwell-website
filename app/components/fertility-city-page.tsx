@@ -6,6 +6,7 @@ import styles from "../fertility-city.module.css";
 export type CityFaq = { question: string; answer: string };
 
 const cityPages = [
+  { city: "Herndon", slug: "/fertility-acupuncture-herndon-va", note: "Right here in Herndon, on Carlisle Drive off Elden Street, with Sunday appointments." },
   { city: "Reston", slug: "/fertility-acupuncture-reston-va", note: "About 10 minutes from Reston Town Center, with Sunday appointments." },
   { city: "Sterling", slug: "/fertility-acupuncture-sterling-va", note: "About 12–15 minutes from Cascades, Potomac Falls, and Sterling Park." },
   { city: "Ashburn", slug: "/fertility-acupuncture-ashburn-va", note: "About 15–20 minutes from Brambleton, Broadlands, and One Loudoun." },

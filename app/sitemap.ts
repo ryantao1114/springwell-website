@@ -14,6 +14,7 @@ const routes = [
   { path: "/care/pain-management", priority: 0.95 },
   { path: "/care/stress-sleep", priority: 0.95 },
   { path: "/care/digestive-support", priority: 0.85 },
+  { path: "/fertility-acupuncture-herndon-va", priority: 0.85 },
   { path: "/fertility-acupuncture-reston-va", priority: 0.85 },
   { path: "/fertility-acupuncture-sterling-va", priority: 0.85 },
   { path: "/fertility-acupuncture-ashburn-va", priority: 0.85 },
