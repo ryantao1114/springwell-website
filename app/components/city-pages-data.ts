@@ -19,6 +19,7 @@ const cityNotes: Record<CityName, string> = {
 const themes: { theme: CityTheme; slugPrefix: string; labelPrefix: string }[] = [
   { theme: "fertility", slugPrefix: "/fertility-acupuncture", labelPrefix: "Fertility acupuncture" },
   { theme: "pain", slugPrefix: "/acupuncture-for-pain", labelPrefix: "Acupuncture for pain" },
+  { theme: "insurance", slugPrefix: "/acupuncture-insurance", labelPrefix: "Acupuncture insurance" },
 ];
 
 const cities: CityName[] = ["Herndon", "Reston", "Sterling", "Ashburn"];
