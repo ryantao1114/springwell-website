@@ -197,6 +197,11 @@ export default function LearnPage() {
           <div className={styles.sectionHeading}><p className="eyebrow" id="springwell-view-title">SpringWell View</p></div>
           <div className={styles.viewList}>
             <div className={styles.viewFeature}>
+              <div className={styles.viewMeta}><span>Women&apos;s health &amp; endometriosis and pelvic pain</span><time dateTime="2026-12-27">December 27, 2026</time></div>
+              <div className={styles.viewCopy}><h3><Link href="/blog/endometriosis-acupuncture-herndon-va">Endometriosis Acupuncture in Herndon, VA: Support for Pelvic Pain, Painful Periods, and Fertility</Link></h3><p>Cycle-based care for painful periods and pelvic pain — and symptom-focused support alongside Mirena, hormonal treatment, and fertility plans.</p></div>
+              <Link className={styles.arrowLink} href="/blog/endometriosis-acupuncture-herndon-va" aria-label="Read about endometriosis acupuncture in Herndon"><ArrowIcon /></Link>
+            </div>
+            <div className={styles.viewFeature}>
               <div className={styles.viewMeta}><span>Women&apos;s health &amp; PCOS and irregular cycles</span><time dateTime="2026-12-22">December 22, 2026</time></div>
               <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-pcos-herndon-va">Acupuncture for PCOS in Herndon, VA: Support for Irregular Cycles and Hormonal Balance</Link></h3><p>How cycle-based acupuncture supports hormonal balance and helps irregular cycles settle into a steadier rhythm.</p></div>
               <Link className={styles.arrowLink} href="/blog/acupuncture-for-pcos-herndon-va" aria-label="Read about acupuncture for PCOS in Herndon"><ArrowIcon /></Link>
