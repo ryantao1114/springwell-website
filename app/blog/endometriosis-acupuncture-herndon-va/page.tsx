@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     url: slug,
     publishedTime: "2026-12-27",
     authors: ["Renjinming Dai, L.Ac."],
-    images: [{ url: "/images/home-womens-health-hero-hd.webp", alt: "Women's health consultation supporting endometriosis care at SpringWell Acupuncture" }],
+    images: [{ url: "/images/endometriosis-hero.jpg", alt: "Women's health consultation supporting endometriosis care at SpringWell Acupuncture" }],
   },
-  twitter: { card: "summary_large_image", title, description, images: ["/images/home-womens-health-hero-hd.webp"] },
+  twitter: { card: "summary_large_image", title, description, images: ["/images/endometriosis-hero.jpg"] },
 };
 
 export default function EndometriosisAcupunctureArticle() {
@@ -65,7 +65,7 @@ export default function EndometriosisAcupunctureArticle() {
         "@type": "BlogPosting",
         headline: title,
         description,
-        image: new URL("/images/home-womens-health-hero-hd.webp", site.url).toString(),
+        image: new URL("/images/endometriosis-hero.jpg", site.url).toString(),
         datePublished: "2026-12-27",
         dateModified: "2026-12-27",
         author: { "@type": "Person", name: "Renjinming Dai, L.Ac.", jobTitle: "Virginia Licensed Acupuncturist", url: new URL("/about", site.url).toString() },
@@ -104,7 +104,7 @@ export default function EndometriosisAcupunctureArticle() {
               <p className={styles.articleDeck}>Cycle-based care for painful periods and pelvic pain — and symptom-focused support alongside Mirena, hormonal treatment, and fertility plans.</p>
               <div className={styles.articleByline}><span>By Renjinming Dai, L.Ac.</span><time dateTime="2026-12-27">December 27, 2026</time><span>6 min read</span></div>
             </div>
-            <div className={styles.articleHeroImage}><Image src="/images/home-womens-health-hero-hd.webp" alt="Women's health consultation supporting endometriosis care at SpringWell Acupuncture" fill priority sizes="(max-width: 760px) 100vw, 42vw" /></div>
+            <div className={styles.articleHeroImage}><Image src="/images/endometriosis-hero.jpg" alt="Women's health consultation supporting endometriosis care at SpringWell Acupuncture" fill priority sizes="(max-width: 760px) 100vw, 42vw" /></div>
           </div>
         </header>
 
