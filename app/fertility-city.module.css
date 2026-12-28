@@ -295,14 +295,20 @@
 
 .verifyClose {
   position: absolute;
-  top: 12px;
-  right: 16px;
+  bottom: 14px;
+  right: 14px;
+  width: 52px;
+  height: 52px;
   border: 0;
-  background: transparent;
+  border-radius: 999px;
+  background: #f3e7d3;
   font-size: 1.8rem;
   line-height: 1;
-  color: #69554c;
+  color: #493c37;
   cursor: pointer;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 24px rgba(32, 24, 21, 0.18);
 }
 
 .verifyTitle {
