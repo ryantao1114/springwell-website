@@ -91,9 +91,16 @@ export function InsuranceFloat({ city }: { city: string }) {
                 Or simply attach photos of the <strong>front and back of your insurance card</strong> and your <strong>driver&apos;s license</strong>
               </li>
             </ol>
-            <a className={styles.verifySubmit} href={`mailto:info@springwellacu.com?subject=${subject}&body=${body}`}>
+            <a
+              className={styles.verifySubmit}
+              href={`mailto:info@springwellacu.com?subject=${subject}&body=${body}`}
+              onClick={copyEmail}
+            >
               Email us now
             </a>
+            <p className={styles.verifyNote}>
+              {copied ? "Email address copied — if your mail app did not open, paste it into a new message." : "No mail app set up? Tap the email address above to copy it."}
+            </p>
             <p className={styles.verifyNote}>Prefer to talk? Call 703-495-2857 and we will verify your benefits by phone.</p>
           </div>
         </div>
