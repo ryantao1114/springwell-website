@@ -3,6 +3,7 @@ import { BottomCTA, InteriorHero, PageShell } from "./site-shell";
 import { site } from "../config/site";
 import { cityPages as allCityPages, relatedCityPages, type CityName } from "./city-pages-data";
 import styles from "../fertility-city.module.css";
+import { InsuranceFloat } from "./insurance-float";
 
 export type CityFaq = { question: string; answer: string };
 
@@ -135,6 +136,7 @@ export function FertilityCityPage({
           </article>
         </div>
       </section>
+      <InsuranceFloat city={city} />
       <BottomCTA />
     </PageShell>
   );
