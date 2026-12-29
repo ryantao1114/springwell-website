@@ -197,6 +197,11 @@ export default function LearnPage() {
           <div className={styles.sectionHeading}><p className="eyebrow" id="springwell-view-title">SpringWell View</p></div>
           <div className={styles.viewList}>
             <div className={styles.viewFeature}>
+              <div className={styles.viewMeta}><span>Stress, anxiety &amp; sleep</span><time dateTime="2026-12-29">December 29, 2026</time></div>
+              <div className={styles.viewCopy}><h3><Link href="/blog/acupuncture-for-stress-and-sleep-herndon-va">Acupuncture for Stress and Sleep in Herndon, VA: Calm the Stress–Anxiety–Sleep Cycle</Link></h3><p>How acupuncture calms the stress–anxiety–sleep cycle, eases 3 AM waking, and helps evenings settle and nights stay whole.</p></div>
+              <Link className={styles.arrowLink} href="/blog/acupuncture-for-stress-and-sleep-herndon-va" aria-label="Read about acupuncture for stress and sleep in Herndon"><ArrowIcon /></Link>
+            </div>
+            <div className={styles.viewFeature}>
               <div className={styles.viewMeta}><span>Women&apos;s health &amp; endometriosis and pelvic pain</span><time dateTime="2026-12-27">December 27, 2026</time></div>
               <div className={styles.viewCopy}><h3><Link href="/blog/endometriosis-acupuncture-herndon-va">Endometriosis Acupuncture in Herndon, VA: Support for Pelvic Pain, Painful Periods, and Fertility</Link></h3><p>Cycle-based care for painful periods and pelvic pain — and symptom-focused support alongside Mirena, hormonal treatment, and fertility plans.</p></div>
               <Link className={styles.arrowLink} href="/blog/endometriosis-acupuncture-herndon-va" aria-label="Read about endometriosis acupuncture in Herndon"><ArrowIcon /></Link>
